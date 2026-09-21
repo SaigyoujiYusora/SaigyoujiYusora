@@ -25,3 +25,14 @@ Here are some ideas to get you started:
 
 [![stats](https://vercel-deploy-org.vercel.app/api/top-langs/?username=SaigyoujiYusora&layout=donut&langs_count=10&exclude_repo=vercel-deploy-org,SaigyoujiYusora.github.io,office365_Tutorial&theme=dark#gh-dark-mode-only)](https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only)
 [![stats](https://vercel-deploy-org.vercel.app/api/top-langs/?username=SaigyoujiYusora&layout=donut&langs_count=10&exclude_repo=vercel-deploy-org,SaigyoujiYusora.github.io,office365_Tutorial&theme=default#gh-light-mode-only)](https://github.com/anuraghazra/github-readme-stats#gh-light-mode-only)
+
+<!-- Copy-paste in your Readme.md file -->
+
+<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=40208202" target="_blank" style="display: block" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=40208202&image_size=auto&color_scheme=dark" width="771" height="auto">
+    <img alt="Dashboard stats of @SaigyoujiYusora" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=40208202&image_size=auto&color_scheme=light" width="771" height="auto">
+  </picture>
+</a>
+
+<!-- Made with [OSS Insight](https://ossinsight.io/) -->
